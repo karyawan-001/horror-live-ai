@@ -1,0 +1,10 @@
+# Kebutuhan Python horror-live-ai (minimal, ringan untuk Termux)
+requests>=2.31
+edge-tts>=6.1
+Pillow>=10.0
+
+# Opsional (JANGAN install bila tidak perlu):
+# gTTS — fallback TTS kedua (pip install gTTS)
+# TikTokLive — pembaca komentar TikTok TIDAK RESMI, read-only, berisiko
+#   terhadap akun, NONAKTIF secara default (pip install TikTokLive).
+#   Baca LIMITATIONS.md sebelum mengaktifkan.

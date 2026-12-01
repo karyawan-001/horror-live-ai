@@ -1,0 +1,19 @@
+# Rahasia — JANGAN PERNAH commit
+.env
+secrets/
+
+# Database & log lokal
+*.db
+*.db-journal
+logs/*.log
+
+# File hasil render & audio sementara
+*.mp4
+assets/audio_tmp/
+assets/backgrounds/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
