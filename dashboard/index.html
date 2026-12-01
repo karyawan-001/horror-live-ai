@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night Shift — Dashboard Live Horor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🌙 THE NIGHT SHIFT</h1>
+  <p class="sub">Dashboard Live Horor Otomatis — tanpa wajah, suara AI</p>
+  <p>Status: <span id="status-live" class="badge">idle</span>
+     <span id="status-platform"></span></p>
+</header>
+
+<main>
+  <section class="card">
+    <h2>🎬 Kontrol Live</h2>
+    <div class="row">
+      <label>Platform
+        <select id="platform">
+          <option value="tiktok">TikTok</option>
+          <option value="facebook">Facebook</option>
+        </select>
+      </label>
+      <label>Episode
+        <select id="episode"></select>
+      </label>
+    </div>
+    <div class="row">
+      <label>Suara AI
+        <select id="suara">
+          <option value="id-ID-ArdiNeural">Ardi (pria, misterius)</option>
+          <option value="id-ID-GadisNeural">Gadis (wanita)</option>
+        </select>
+      </label>
+      <label>Visual
+        <select id="visual">
+          <option value="rumah_kosong">Rumah kosong gelap</option>
+          <option value="hutan_kabut">Hutan berkabut</option>
+          <option value="lorong_rs">Lorong rumah sakit</option>
+          <option value="bayangan">Bayangan misterius</option>
+          <option value="boneka">Boneka menyeramkan</option>
+          <option value="kuburan">Kuburan tengah malam</option>
+          <option value="jalanan_hujan">Jalanan hujan deras</option>
+          <option value="animasi_bergerak">Animasi cerita bergerak</option>
+        </select>
+      </label>
+      <label>Durasi (menit)
+        <input id="durasi" type="number" value="60" min="10" max="480">
+      </label>
+    </div>
+    <div class="row tombol">
+      <button id="btn-start" class="btn mulai">▶ START LIVE</button>
+      <button id="btn-pause" class="btn jeda">⏸ PAUSE</button>
+      <button id="btn-stop" class="btn berhenti">■ STOP LIVE</button>
+    </div>
+    <p id="pesan" class="pesan"></p>
+  </section>
+
+  <section class="card">
+    <h2>📊 Statistik Sesi</h2>
+    <div class="grid-stat">
+      <div><span>Penonton maks</span><b id="stat-penonton">-</b></div>
+      <div><span>Komentar</span><b id="stat-komentar">0</b></div>
+      <div><span>Diamond TikTok</span><b id="stat-diamond">0</b></div>
+      <div><span>Estimasi USD</span><b id="stat-usd">$0</b></div>
+      <div><span>Durasi</span><b id="stat-durasi">0 mnt</b></div>
+      <div><span>Antrean komentar</span><b id="stat-antrean">0</b></div>
+    </div>
+    <p class="catatan">Angka penonton/gift hanya tampil bila platform menyediakannya.
+       Bila tidak tersedia, tertulis "-" — sistem tidak mengarang angka.</p>
+  </section>
+
+  <section class="card">
+    <h2>💬 Komentar Manual (Manual Bridge)</h2>
+    <p class="catatan">TikTok tidak punya API resmi untuk komentar live. Tempel komentar
+       penonton di sini — AI akan menjawabnya lewat SUARA di stream.</p>
+    <div class="row">
+      <input id="komentar-nama" type="text" placeholder="Username penonton">
+      <input id="komentar-teks" type="text" placeholder="Tulis / tempel komentar penonton...">
+      <button id="btn-kirim-komentar" class="btn kecil">Kirim ke AI</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🕒 Jadwal Otomatis</h2>
+    <p>Jadwal berikutnya: <b id="jadwal-berikutnya">-</b></p>
+    <div class="row">
+      <input id="jadwal-baru" type="text" placeholder="12:00,18:30,21:00,00:00">
+      <button id="btn-simpan-jadwal" class="btn kecil">Simpan Jadwal</button>
+    </div>
+    <p class="catatan">Format HH:MM dipisah koma (WIB). HP harus menyala dan
+       Termux tidak boleh dimatikan Android saat jadwal berjalan.</p>
+  </section>
+
+  <section class="card">
+    <h2>📜 Log Aktivitas AI</h2>
+    <pre id="log" class="log">Memuat log...</pre>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Dashboard Live Horor — tema gelap, ringan untuk browser HP. */
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 0 12px 40px;
+  background: #0a0a12; color: #e8e8f0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+header { text-align: center; padding: 18px 0 6px; }
+header h1 { margin: 0; color: #c0392b; letter-spacing: 2px; font-size: 26px; }
+header .sub { margin: 4px 0; color: #9a9ab0; font-size: 14px; }
+.badge {
+  display: inline-block; padding: 2px 10px; border-radius: 12px;
+  background: #333; color: #fff; font-size: 13px; text-transform: uppercase;
+}
+.badge.live { background: #c0392b; }
+.badge.paused { background: #d4a017; color: #111; }
+.badge.failed { background: #7b1f16; }
+main { max-width: 720px; margin: 0 auto; }
+.card {
+  background: #14141f; border: 1px solid #26263a; border-radius: 10px;
+  padding: 14px; margin-top: 14px;
+}
+.card h2 { margin: 0 0 10px; font-size: 17px; color: #e74c3c; }
+.row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 10px; }
+.row label { flex: 1 1 160px; font-size: 13px; color: #b9b9cc; }
+.row input, .row select {
+  width: 100%; margin-top: 4px; padding: 9px;
+  background: #0d0d16; color: #fff; border: 1px solid #33334d; border-radius: 6px;
+}
+.btn {
+  padding: 11px 18px; border: none; border-radius: 8px; cursor: pointer;
+  font-size: 15px; font-weight: 700; color: #fff;
+}
+.btn.mulai { background: #27ae60; flex: 2; }
+.btn.jeda { background: #d4a017; color: #111; flex: 1; }
+.btn.berhenti { background: #c0392b; flex: 1; }
+.btn.kecil { background: #2c3e50; }
+.btn:disabled { opacity: .45; cursor: default; }
+.pesan { color: #f1c40f; font-size: 14px; min-height: 18px; }
+.grid-stat { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.grid-stat div {
+  background: #0d0d16; border: 1px solid #26263a; border-radius: 8px;
+  padding: 10px; text-align: center;
+}
+.grid-stat span { display: block; font-size: 12px; color: #9a9ab0; }
+.grid-stat b { font-size: 19px; }
+.catatan { font-size: 12px; color: #8a8aa0; }
+.log {
+  background: #000; color: #7CFC9A; font-size: 12px;
+  padding: 10px; border-radius: 6px; max-height: 220px; overflow-y: auto;
+  white-space: pre-wrap; word-break: break-word;
+}
